@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title>Largest Number</title>
+        <style>
+            #lar
+            {
+                font-family: Arial, Helvetica, sans-serif;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 id="lar">Largest Number</h1>
+        <script>
+            let a=window.prompt("enter A :");
+            let b=window.prompt("enter B :");
+            let c=window.prompt("enter C :");
+            document.write("First number : " +a + "<br>");
+            document.write("Second number : " +b+"<br>");
+            document.write("Third number : " +c+"<br>");
+
+            if(a>b&&a>c)
+            {
+               window.alert("A is Largest");
+            }
+            else if(b>c&&c>a)
+            {
+                window.alert("B is Largest");
+            }
+            else if(c>a&&c>b)
+            {
+                window.alert("C is Largest");
+            }
+            else if(a==b)
+            {
+                window.alert("A and B is equal");
+            }
+            else if(b==c)
+            {
+                window.alert("B and C is equal");
+            }
+            else if(a==c)
+            {
+                window.alert("A and C is equal");
+            }
+            else
+            {
+                window.alert("all are equal")
+            }
+            for(i=1;i<=10;i++)
+            {
+                document.write(i + "<br>")
+            }
+            let z= 5.41;
+            document.write("MATH OBJECTS"+ "<br>")
+            document.write("sqrt:" +Math.sqrt(z)+ "<br>");
+            document.write("ceil :"+Math.ceil(z)+ "<br>");
+            document.write("floor :"+Math.floor(z)+ "<br>");
+            document.write("pow:"+Math.pow(z)+ "<br>" );
+
+            let s="hello";
+            document.write("STRING OBJECTS" +"<br>");
+            let len=s.length;
+            document.write(len);       
+        </script>
+    </body>
+</html>

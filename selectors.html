@@ -1,0 +1,51 @@
+<html>
+
+<head>
+    <title>selectors</title>
+    <style>
+        .para {
+            color: rgb(230, 104, 125);
+        }
+
+        #div {
+            height: 100px;
+            width: 100px;
+            background-color: aqua;
+            color: black;
+            text-align: center;
+        }
+
+        * {
+            color: orange;
+        }
+
+        h1 {
+            color: red;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+            'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        h2,h3{
+            color: greenyellow;
+        }
+    </style>
+</head>
+
+<body>
+    <p class="para">this is class selector</p>
+    <div id="div"><p>this is id selector</p></div>
+    <p>this is universal selector </p>
+    <h1 >element selector h1</h1>
+     <h2>group selector h2 </h2>
+     <h3>group selector h3</h3>
+</body>
+
+</html>
+
+
+/* 
+combinator selector 
+
+descendent  div p
+adjacent    div+p 
+child       div>p 
+general     div~p  * /
